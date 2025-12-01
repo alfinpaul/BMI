@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMI</title>
+
+  <!-- Highcharts + modules -->
+  <script src="https://code.highcharts.com/highcharts.js"></script>
+  <script src="https://code.highcharts.com/highcharts-more.js"></script>
+  <script src="https://code.highcharts.com/modules/solid-gauge.js"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body class="dark">
+
+
+
+  <div class="page">
+    <div class="card" role="main" aria-labelledby="pageTitle">
+
+      <!-- LEFT: controls -->
+      <section class="controls" aria-label="Controls">
+        <div class="brand">
+          <div class="logo">B</div>
+          <div>
+            <div class="title" id="pageTitle">BMI</div>
+            <div class="subtitle">Futuristic health assistant</div>
+          </div>
+        </div>
+
+        <div class="sliders">
+          <div>
+            <label class="small">Age <span class="value" id="ageVal">28</span></label>
+            <input id="age" type="range" min="10" max="100" value="28" aria-label="Age slider">
+          </div>
+
+          <div>
+            <label class="small">Height (cm) <span class="value" id="heightVal">170</span></label>
+            <input id="height" type="range" min="120" max="220" value="170" aria-label="Height slider">
+          </div>
+
+          <div>
+            <label class="small">Weight (kg) <span class="value" id="weightVal">70</span></label>
+            <input id="weight" type="range" min="30" max="200" value="70" aria-label="Weight slider">
+          </div>
+
+          <div class="toggles">
+            <div id="female" class="gender">Female</div>
+            <div id="male" class="gender active">Male</div>
+          </div>
+
+          <div class="action-row">
+
+            <button class="btn ghost" id="resetBtn" aria-label="Reset values">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: gauge + info -->
+      <section class="gauge-panel" aria-label="BMI gauge and information">
+        <div class="bmi-number" id="bmiNumber">—</div>
+        <div id="gauge" style="width:100%;max-width:420px;height:320px"></div>
+        <div class="category" id="bmiCategory">—</div>
+        <div class="tips" id="bmiTips">Adjust sliders and press Calculate or use live update.</div>
+      </section>
+
+    </div>
+  </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
